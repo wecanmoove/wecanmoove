@@ -46,6 +46,7 @@ I build and optimize data infrastructure on Databricks — from cluster cost ana
 
 | Project | Description |
 |---------|-------------|
+| [snowflake-cost-dashboard](https://github.com/wecanmoove/snowflake-cost-dashboard) | An open source dashboard for Snowflake costs. ![License](https://img.shields.io/badge/License-Apache%202.0-orange?style=flat-square) ![Status](https://img.shields.io/badge/status-0.0.1-orange?style=flat-square) ![Stack](https://img.shields.io/badge/stack-Next.js%20%2B%20FastAPI-orange?style=flat-square) |
 | [databricks-optimization-suite](https://github.com/wecanmoove/databricks-optimization-suite) | Cluster cost analysis, rightsizing recommendations, and real-time monitoring for Databricks workspaces |
 | [databricks-pipeline-framework](https://github.com/wecanmoove/databricks-pipeline-framework) | Enterprise-grade data pipeline framework built on PySpark and Delta Lake |
 | [databricks-terraform-modules](https://github.com/wecanmoove/databricks-terraform-modules) | Reusable Terraform modules for provisioning Databricks infrastructure at scale |
