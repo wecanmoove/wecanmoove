@@ -33,6 +33,16 @@ Welcome to my GitHub profile! I'm a passionate software engineer specializing in
                           - - Google Cloud Platform
                             - - Docker | Kubernetes
                               - - CI/CD Pipelines (GitHub Actions, Jenkins)
+                               
+                                - #### 🔧 CKA & Kubernetes Administration
+                                - - **Kubernetes Cluster Management** | kubectl | kubeadm | Helm | kustomize
+                                  - - **Container Orchestration** | Pod Management | Services | Ingress | StatefulSets
+                                    - - **Storage Management** | PersistentVolumes | PersistentVolumeClaims | Storage Classes
+                                      - - **Networking** | CNI Plugins | Network Policies | Service Mesh (Istio)
+                                        - - **Security** | RBAC | Pod Security Policies | Secrets Management | Network Segmentation
+                                          - - **Monitoring & Logging** | Prometheus | Grafana | ELK Stack | Loki | Jaeger
+                                            - - **CI/CD with Kubernetes** | GitOps | ArgoCD | Flux | GitLab CI/CD | GitHub Actions
+                                              - - **CKA Exam Preparation** | Core Concepts | Configuration | Multi-container Pods | Troubleshooting
                                 - - Infrastructure as Code (Terraform)
                                  
                                   - ---
