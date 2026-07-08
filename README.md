@@ -1,6 +1,6 @@
 # Hi there! 👋 I'm wecanmoove
 
-## Cloud & AI Infrastructure Engineer | CKA | K8s | GCP · AWS · Azure
+## DevOps & AI Infrastructure Engineer | CKA | K8s | GCP · AWS · Azure
 
 I design and operate cloud-native infrastructure, Kubernetes clusters, and AI/ML platforms at scale.
 
